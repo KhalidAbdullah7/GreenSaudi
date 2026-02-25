@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Arabia — Saudi Agricultural Regions & Farming Guide</title>
+  <meta name="description" content="Explore Saudi Arabia's 13 agricultural regions, their most popular plants, planting techniques, and seasonal calendars. Your expert farming guide for the Kingdom." />
+  <meta name="keywords" content="Saudi Arabia farming, agricultural regions, planting guide, Saudi crops, date palms, wheat, Riyadh farming, Asir agriculture" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Animated Background Particles -->
+  <div class="bg-particles" id="bgParticles"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Green<span class="logo-accent">Arabia</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#regions" class="nav-link">Regions</a></li>
+        <li><a href="#explorer" class="nav-link">Plant Explorer</a></li>
+        <li><a href="#calendar" class="nav-link">Planting Calendar</a></li>
+        <li><a href="#insights" class="nav-link">Insights</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="sand-waves"></div>
+      <div class="floating-leaves" id="floatingLeaves"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Expert Agricultural Intelligence
+      </div>
+      <h1 class="hero-title">
+        Cultivating the<br />
+        <span class="title-gradient">Kingdom's</span><br />
+        Green Future
+      </h1>
+      <p class="hero-subtitle">
+        A comprehensive guide to Saudi Arabia's 13 agricultural regions — their iconic crops, proven cultivation methods, and optimal planting seasons crafted from 20+ years of field expertise.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-number">13</span>
+          <span class="stat-label">Agricultural Regions</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">60+</span>
+          <span class="stat-label">Major Crops</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">1400</span>
+          <span class="stat-label">Years of Heritage</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#regions" class="btn-primary">Explore Regions</a>
+        <a href="#calendar" class="btn-secondary">Planting Calendar</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll to discover</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Regions Overview Section -->
+  <section class="section regions-section" id="regions">
+    <div class="section-header">
+      <span class="section-tag">Geographic Intelligence</span>
+      <h2 class="section-title">Saudi Arabia's <span class="text-accent">Agricultural Regions</span></h2>
+      <p class="section-subtitle">Click any region to explore its unique agricultural profile, signature crops, and expert cultivation insights.</p>
+    </div>
+
+    <!-- Saudi Map SVG -->
+    <div class="map-container">
+      <div class="map-wrapper">
+        <svg class="saudi-map" id="saudiMap" viewBox="0 0 800 700" xmlns="http://www.w3.org/2000/svg">
+          <!-- Simplified Saudi Arabia map with regions as interactive zones -->
+          <!-- Background country shape -->
+          <defs>
+            <radialGradient id="mapGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#1a3a2a" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#0a1a12" stop-opacity="0.2"/>
+            </radialGradient>
+            <filter id="regionGlow">
+              <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+              <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <!-- Country outline -->
+          <path d="M180,80 L320,60 L450,50 L580,80 L650,120 L720,180 L740,260 L730,350 L700,420 L680,480 L650,540 L620,580 L580,610 L540,640 L500,660 L460,670 L400,680 L340,660 L300,630 L280,600 L240,560 L200,520 L160,480 L120,420 L90,360 L80,280 L90,200 L130,130 Z" 
+                fill="url(#mapGlow)" stroke="#2a5a3a" stroke-width="2" opacity="0.6"/>
+
+          <!-- Region: Riyadh (Central) -->
+          <g class="map-region" data-region="riyadh" id="mapRiyadh">
+            <path d="M350,200 L480,190 L520,280 L500,370 L420,390 L340,360 L310,280 Z" 
+                  fill="#1a6b3a" stroke="#4ade80" stroke-width="1.5" class="region-path"/>
+            <text x="420" y="290" class="map-label">Riyadh</text>
+          </g>
+
+          <!-- Region: Makkah (West) -->
+          <g class="map-region" data-region="makkah" id="mapMakkah">
+            <path d="M130,200 L240,180 L280,240 L300,320 L260,380 L180,380 L120,320 L110,250 Z" 
+                  fill="#2d5a1a" stroke="#86efac" stroke-width="1.5" class="region-path"/>
+            <text x="205" y="290" class="map-label">Makkah</text>
+          </g>
+
+          <!-- Region: Madinah -->
+          <g class="map-region" data-region="madinah" id="mapMadinah">
+            <path d="M180,100 L320,80 L360,150 L340,210 L260,220 L190,200 L160,150 Z" 
+                  fill="#1a4a2a" stroke="#6ee7b7" stroke-width="1.5" class="region-path"/>
+            <text x="260" y="155" class="map-label">Madinah</text>
+          </g>
+
+          <!-- Region: Asir (Southwest) -->
+          <g class="map-region" data-region="asir" id="mapAsir">
+            <path d="M140,420 L240,400 L280,450 L270,530 L220,570 L160,550 L120,490 Z" 
+                  fill="#2a7a1a" stroke="#a3e635" stroke-width="1.5" class="region-path"/>
+            <text x="195" y="490" class="map-label">Asir</text>
+          </g>
+
+          <!-- Region: Eastern Province -->
+          <g class="map-region" data-region="eastern" id="mapEastern">
+            <path d="M530,100 L650,90 L720,160 L740,260 L700,340 L620,360 L540,300 L510,200 Z" 
+                  fill="#1a5a4a" stroke="#5eead4" stroke-width="1.5" class="region-path"/>
+            <text x="620" y="230" class="map-label">Eastern</text>
+          </g>
+
+          <!-- Region: Qassim -->
+          <g class="map-region" data-region="qassim" id="mapQassim">
+            <path d="M300,120 L420,110 L460,170 L450,220 L370,230 L300,210 L280,160 Z" 
+                  fill="#3a6a1a" stroke="#bef264" stroke-width="1.5" class="region-path"/>
+            <text x="370" y="175" class="map-label">Al-Qassim</text>
+          </g>
+
+          <!-- Region: Ha'il -->
+          <g class="map-region" data-region="hail" id="mapHail">
+            <path d="M300,60 L400,50 L440,100 L420,140 L350,145 L290,120 Z" 
+                  fill="#2a5a0a" stroke="#d9f99d" stroke-width="1.5" class="region-path"/>
+            <text x="365" y="103" class="map-label">Ha'il</text>
+          </g>
+
+          <!-- Region: Tabuk (Northwest) -->
+          <g class="map-region" data-region="tabuk" id="mapTabuk">
+            <path d="M80,80 L190,70 L200,130 L180,180 L120,170 L75,130 Z" 
+                  fill="#1a4a3a" stroke="#67e8f9" stroke-width="1.5" class="region-path"/>
+            <text x="135" y="130" class="map-label">Tabuk</text>
+          </g>
+
+          <!-- Region: Jizan -->
+          <g class="map-region" data-region="jizan" id="mapJizan">
+            <path d="M140,560 L210,545 L240,600 L220,650 L170,660 L130,620 Z" 
+                  fill="#3a7a0a" stroke="#a3e635" stroke-width="1.5" class="region-path"/>
+            <text x="183" y="610" class="map-label">Jizan</text>
+          </g>
+
+          <!-- Region: Najran -->
+          <g class="map-region" data-region="najran" id="mapNajran">
+            <path d="M250,560 L380,540 L400,610 L370,660 L280,670 L240,620 Z" 
+                  fill="#2a6a1a" stroke="#86efac" stroke-width="1.5" class="region-path"/>
+            <text x="318" y="615" class="map-label">Najran</text>
+          </g>
+
+          <!-- Region: Al-Baha -->
+          <g class="map-region" data-region="albaha" id="mapAlbaha">
+            <path d="M190,400 L250,390 L270,430 L255,475 L200,480 L175,445 Z" 
+                  fill="#2a5a2a" stroke="#6ee7b7" stroke-width="1.5" class="region-path"/>
+            <text x="222" y="440" class="map-label" font-size="9">Al-Baha</text>
+          </g>
+
+          <!-- Region: Al-Jouf (North) -->
+          <g class="map-region" data-region="aljouf" id="mapAljouf">
+            <path d="M90,40 L200,30 L220,75 L190,100 L110,90 L75,65 Z" 
+                  fill="#1a3a4a" stroke="#7dd3fc" stroke-width="1.5" class="region-path"/>
+            <text x="148" y="68" class="map-label" font-size="9">Al-Jouf</text>
+          </g>
+
+          <!-- Region: Northern Borders -->
+          <g class="map-region" data-region="northern" id="mapNorthern">
+            <path d="M200,30 L380,20 L400,60 L350,80 L250,75 L215,55 Z" 
+                  fill="#1a4a5a" stroke="#93c5fd" stroke-width="1.5" class="region-path"/>
+            <text x="300" y="52" class="map-label" font-size="9">Northern</text>
+          </g>
+
+          <!-- Compass Rose -->
+          <g transform="translate(720,50)">
+            <circle cx="0" cy="0" r="25" fill="rgba(0,0,0,0.5)" stroke="#4ade80" stroke-width="1"/>
+            <text x="0" y="-12" text-anchor="middle" fill="#4ade80" font-size="10" font-weight="bold">N</text>
+            <text x="0" y="17" text-anchor="middle" fill="#9ca3af" font-size="8">S</text>
+            <text x="-14" y="4" text-anchor="middle" fill="#9ca3af" font-size="8">W</text>
+            <text x="14" y="4" text-anchor="middle" fill="#9ca3af" font-size="8">E</text>
+            <line x1="0" y1="-8" x2="0" y2="8" stroke="#4ade80" stroke-width="1.5"/>
+            <line x1="-8" y1="0" x2="8" y2="0" stroke="#4ade80" stroke-width="1.5"/>
+          </g>
+        </svg>
+
+        <div class="map-tooltip" id="mapTooltip"></div>
+      </div>
+
+      <!-- Region Cards Grid -->
+      <div class="regions-grid" id="regionsGrid">
+        <!-- Dynamically populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Plant Explorer Section -->
+  <section class="section explorer-section" id="explorer">
+    <div class="section-header">
+      <span class="section-tag">Botanical Intelligence</span>
+      <h2 class="section-title">Plant <span class="text-accent">Explorer</span></h2>
+      <p class="section-subtitle">Explore detailed cultivation profiles for Saudi Arabia's most significant crops.</p>
+    </div>
+
+    <div class="explorer-filters">
+      <button class="filter-btn active" data-filter="all">All Plants</button>
+      <button class="filter-btn" data-filter="fruit">Fruits</button>
+      <button class="filter-btn" data-filter="grain">Grains & Legumes</button>
+      <button class="filter-btn" data-filter="vegetable">Vegetables</button>
+      <button class="filter-btn" data-filter="herb">Herbs & Aromatics</button>
+      <button class="filter-btn" data-filter="tree">Trees</button>
+    </div>
+
+    <div class="plants-grid" id="plantsGrid">
+      <!-- Dynamically populated -->
+    </div>
+  </section>
+
+  <!-- Plant Detail Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="plant-modal" id="plantModal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Planting Calendar Section -->
+  <section class="section calendar-section" id="calendar">
+    <div class="section-header">
+      <span class="section-tag">Seasonal Intelligence</span>
+      <h2 class="section-title">Planting <span class="text-accent">Calendar</span></h2>
+      <p class="section-subtitle">Optimal planting and harvesting windows for Saudi Arabia's major crops, calibrated for each climate zone.</p>
+    </div>
+
+    <div class="calendar-container">
+      <div class="calendar-legend">
+        <div class="legend-item"><span class="legend-dot plant"></span>Planting</div>
+        <div class="legend-item"><span class="legend-dot grow"></span>Growing</div>
+        <div class="legend-item"><span class="legend-dot harvest"></span>Harvest</div>
+        <div class="legend-item"><span class="legend-dot rest"></span>Rest</div>
+      </div>
+      <div class="calendar-table-wrap">
+        <table class="calendar-table" id="calendarTable">
+          <!-- Populated by JS -->
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expert Insights Section -->
+  <section class="section insights-section" id="insights">
+    <div class="section-header">
+      <span class="section-tag">Field-Tested Knowledge</span>
+      <h2 class="section-title">Expert <span class="text-accent">Insights</span></h2>
+      <p class="section-subtitle">Key agricultural principles refined across 20 years of Saudi field expertise.</p>
+    </div>
+
+    <div class="insights-grid">
+      <div class="insight-card" data-aos="fade-up">
+        <div class="insight-icon">💧</div>
+        <h3>Water Management</h3>
+        <p>Saudi Arabia receives &lt;100mm annual rainfall in most regions. Drip irrigation with 40–60% water savings over flood irrigation is essential. In the Eastern Province, brackish water desalination units paired with precision sensors have revolutionized crop yields since 2010.</p>
+        <ul class="insight-list">
+          <li>Deficit irrigation for drought-tolerant crops (dates, olives)</li>
+          <li>Soil moisture sensors at 20cm and 40cm depths</li>
+          <li>Night-time irrigation to minimize evaporation</li>
+        </ul>
+      </div>
+
+      <div class="insight-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="insight-icon">🌡️</div>
+        <h3>Climate Adaptation</h3>
+        <p>Asir's highland cool breezes (8–22°C) enable temperate crops impossible elsewhere. Riyadh's extreme summer heat (45°C+) demands heat-tolerant varieties and shade netting. Coastal Jizan's humidity requires fungal-resistant cultivars.</p>
+        <ul class="insight-list">
+          <li>30–40% shade nets reduce canopy temperature by 6–8°C</li>
+          <li>South-facing orientation for highland terraces</li>
+          <li>Evaporative cooling in greenhouse systems</li>
+        </ul>
+      </div>
+
+      <div class="insight-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="insight-icon">🌱</div>
+        <h3>Soil Engineering</h3>
+        <p>Saudi soils range from heavy saline alluvials in the Eastern Province to skeletal rocky soils in Asir and deep aeolian sandy soils in the Nafud desert. Each requires distinct amendment strategies for productive farming.</p>
+        <ul class="insight-list">
+          <li>Gypsum (2–4 tonnes/ha) for saline-sodic remediation</li>
+          <li>Biochar at 5% v/v improves sandy soil water retention 3×</li>
+          <li>Composted camel manure — ideal natural fertilizer</li>
+        </ul>
+      </div>
+
+      <div class="insight-card" data-aos="fade-up">
+        <div class="insight-icon">📅</div>
+        <h3>Season Planning</h3>
+        <p>Saudi Arabia's agricultural calendar differs drastically from temperate regions. The main growing season runs October–April. Summer (June–September) is largely fallow except for desert-adapted crops and heavily controlled greenhouse production.</p>
+        <ul class="insight-list">
+          <li>Winter main season: Oct–Feb planting, Mar–May harvest</li>
+          <li>Spring flash season: Feb–Mar for fast crops (radish, lettuce)</li>
+          <li>Summer only under shade/greenhouse: okra, heat-resistant tomatoes</li>
+        </ul>
+      </div>
+
+      <div class="insight-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="insight-icon">🐛</div>
+        <h3>Pest & Disease Control</h3>
+        <p>The Red Palm Weevil (Rhynchophorus ferrugineus) is the most devastating threat to date palm orchards. Integrated Pest Management (IPM) using pheromone traps, biological controls, and systemic insecticides has reduced mortality by 70% in monitored plantations.</p>
+        <ul class="insight-list">
+          <li>Pheromone trap density: 1 per 5 date palms</li>
+          <li>Trichoderma-based bio-fungicides for soil pathogens</li>
+          <li>Yellow sticky traps for whitefly monitoring in vegetables</li>
+        </ul>
+      </div>
+
+      <div class="insight-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="insight-icon">📊</div>
+        <h3>Vision 2030 & AgriTech</h3>
+        <p>Saudi Arabia's Vision 2030 targets food security with massive investments in vertical farming, hydroponics, and smart irrigation. The Kingdom now has over 150 commercial hydroponic facilities, with a 35% annual growth rate in the sector.</p>
+        <ul class="insight-list">
+          <li>Controlled Environment Agriculture (CEA) for leafy greens</li>
+          <li>UAV-based crop monitoring in large wheat farms</li>
+          <li>AI-powered soil analysis platforms</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Green<span class="logo-accent">Arabia</span></span>
+        <p>Expert agricultural intelligence for the Kingdom of Saudi Arabia, rooted in 20+ years of field research and regional expertise.</p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Explore</h4>
+        <a href="#regions">Regions</a>
+        <a href="#explorer">Plant Explorer</a>
+        <a href="#calendar">Planting Calendar</a>
+        <a href="#insights">Expert Insights</a>
+      </div>
+      <div class="footer-links-group">
+        <h4>Focus Areas</h4>
+        <a href="#">Date Palm Cultivation</a>
+        <a href="#">Wheat & Grains</a>
+        <a href="#">Water Management</a>
+        <a href="#">Sustainable Farming</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 GreenArabia — Agricultural Intelligence Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
